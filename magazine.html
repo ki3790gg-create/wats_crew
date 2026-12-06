@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap">
 <style>
 /* Magazine reader: one issue, its pages stacked at reading size. */
-:root { --bg: #ffffff; --fg: #111111; --muted: #8b8f7a; --deep: #607829; --paper: #f3f5ea; color-scheme: light; }
+:root { --bg: #ffffff; --fg: #111111; --muted: #8b8f7a; --deep: #607829; --paper: #f3f5ea; --ease: cubic-bezier(.65,0,.25,1); color-scheme: light; }
 * { box-sizing: border-box; }
 html, body { overflow-x: clip; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: "Gowun Dodum", -apple-system, "Noto Sans KR", sans-serif;
@@ -30,6 +30,10 @@ img { max-width: 100%; }
 .foot { display: flex; justify-content: center; margin-top: 48px; }
 .foot a { color: var(--deep); text-decoration: none; border: 1.5px solid var(--deep); border-radius: 999px; padding: 10px 22px; font-size: 15px; }
 .foot a:hover, .foot a:focus-visible { background: var(--deep); color: #fff; outline: none; }
+.to-top { position: fixed; z-index: 20; right: calc(max(20px, env(safe-area-inset-right, 0px)) + 4px); bottom: calc(env(safe-area-inset-bottom, 0px) + 24px); width: 52px; height: 52px; display: grid; place-items: center; padding: 0; border: 1.5px solid var(--deep); border-radius: 50%; background: #fff; color: var(--deep); cursor: pointer; box-shadow: 0 4px 14px rgba(29,29,27,.12); opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .3s ease, transform .3s var(--ease), visibility .3s, background .25s ease, color .25s ease; }
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.to-top:hover, .to-top:focus-visible { background: var(--deep); color: #fff; outline: none; }
 </style>
 </head>
 <body>
@@ -46,6 +50,8 @@ img { max-width: 100%; }
   <li><figure><img src="images/mag1-p2.jpg" width="1400" height="1971" alt="왓츠 이야기 제1호 2쪽: 크루 보이스 내가 생각하는 왓츠, 삼춘의 비밀 저금밭 만화, 참여 안내" loading="lazy"><figcaption>2p</figcaption></figure></li>
 </ol>
 <nav class="foot"><a href="index.html">메인으로 돌아가기</a></nav>
+<button type="button" class="to-top" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script>(function(){var b=document.querySelector('.to-top');function f(){b.classList.toggle('show',window.scrollY>400)}addEventListener('scroll',f,{passive:true});f();})();</script>
 <script src="cursor.js"></script>
 </body>
 </html>

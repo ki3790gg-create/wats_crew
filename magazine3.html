@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>왓츠 이야기 제3호</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap">
+<style>
+/* Magazine reader: one issue, its pages stacked at reading size. */
+:root { --bg: #ffffff; --fg: #111111; --muted: #8b8f7a; --deep: #607829; --paper: #f3f5ea; --ease: cubic-bezier(.65,0,.25,1); color-scheme: light; }
+* { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: "Gowun Dodum", -apple-system, "Noto Sans KR", sans-serif;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 56px; }
+img { max-width: 100%; }
+.top { display: flex; justify-content: space-between; align-items: center; max-width: 920px; margin: 0 auto; padding-block: 24px; }
+.top img { height: 32px; width: auto; display: block; }
+.top a.back { color: var(--fg); text-decoration: none; font-size: 14px; }
+.top a.back:hover, .top a.back:focus-visible { color: var(--deep); }
+.head { max-width: 920px; margin: 24px auto 32px; border-bottom: 1.5px solid var(--fg); padding-bottom: 14px; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+.head p { margin: 0; font-size: 13px; letter-spacing: .12em; color: var(--muted); }
+.head h1 { margin: 4px 0 0; font-weight: 400; font-size: clamp(26px, 4vw, 36px); text-wrap: balance; }
+.head span { font-size: 13px; color: var(--muted); }
+.pages { display: grid; gap: 32px; max-width: 920px; margin: 0 auto; padding: 0; list-style: none; }
+.pages figure { margin: 0; }
+.pages img { display: block; width: 100%; height: auto; background: var(--paper); box-shadow: 0 1px 0 rgba(0,0,0,.06), 0 12px 32px -18px rgba(0,0,0,.35); }
+.pages figcaption { margin-top: 10px; text-align: right; font-size: 13px; color: var(--muted); }
+.foot { display: flex; justify-content: center; margin-top: 48px; }
+.foot a { color: var(--deep); text-decoration: none; border: 1.5px solid var(--deep); border-radius: 999px; padding: 10px 22px; font-size: 15px; }
+.foot a:hover, .foot a:focus-visible { background: var(--deep); color: #fff; outline: none; }
+.to-top { position: fixed; z-index: 20; right: calc(max(20px, env(safe-area-inset-right, 0px)) + 4px); bottom: calc(env(safe-area-inset-bottom, 0px) + 24px); width: 52px; height: 52px; display: grid; place-items: center; padding: 0; border: 1.5px solid var(--deep); border-radius: 50%; background: #fff; color: var(--deep); cursor: pointer; box-shadow: 0 4px 14px rgba(29,29,27,.12); opacity: 0; visibility: hidden; transform: translateY(12px); transition: opacity .3s ease, transform .3s var(--ease), visibility .3s, background .25s ease, color .25s ease; }
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.to-top:hover, .to-top:focus-visible { background: var(--deep); color: #fff; outline: none; }
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="back" href="index.html">← 메인으로</a>
+  <a href="index.html"><img src="images/logo.png" alt="왓츠 메인으로"></a>
+</header>
+<div class="head">
+  <div><p>MAGAZINE · 제3호</p><h1>왓츠 이야기</h1></div>
+  <span>2026년 12월 · 7쪽</span>
+</div>
+<ol class="pages">
+  <li><figure><img src="images/mag3-cover.jpg" width="840" height="1194" alt="왓츠 이야기 제3호 표지: Wimi, With Me!! 큐레이션 진 Wat's vol 3, 위미 돌담길과 구름 사진"><figcaption>표지</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p1.jpg" width="837" height="1194" alt="왓츠 이야기 제3호 1쪽: 삼춘과의 재회, 말똥성게 이야기, 쏨이가 솜이가 되기까지" loading="lazy"><figcaption>1p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p2.jpg" width="840" height="1194" alt="왓츠 이야기 제3호 2쪽: 큐레이션 1 맛있는 위미, 성게 타르트 위미솜이 개발 과정" loading="lazy"><figcaption>2p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p3.jpg" width="837" height="1194" alt="왓츠 이야기 제3호 3쪽: Wat's MAKERS, 솜이 개발 비하인드 인터뷰" loading="lazy"><figcaption>3p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p4.jpg" width="840" height="1194" alt="왓츠 이야기 제3호 4쪽: 위미의 수세미 말랑땡감 이야기 조각" loading="lazy"><figcaption>4p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p5.jpg" width="837" height="1193" alt="왓츠 이야기 제3호 5쪽: Archive & Memory, 위미의 감과 꽃, 위미의 길" loading="lazy"><figcaption>5p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p6.jpg" width="840" height="1193" alt="왓츠 이야기 제3호 6쪽: 우리가 담고 싶은 위미, 우리 되미 1·2·3" loading="lazy"><figcaption>6p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-p7.jpg" width="837" height="1194" alt="왓츠 이야기 제3호 7쪽: 그 시절 우리 집 마당에 열리던 작은 잔치, 삼춘시리즈 3탄 복작복작 우리집 마당 만화, 크레딧" loading="lazy"><figcaption>7p</figcaption></figure></li>
+  <li><figure><img src="images/mag3-back.jpg" width="840" height="1194" alt="왓츠 이야기 제3호 뒤표지: 2026. Dec. Local Curation Zine 왓츠이야기 Vol 3." loading="lazy"><figcaption>뒤표지</figcaption></figure></li>
+</ol>
+<nav class="foot"><a href="index.html">메인으로 돌아가기</a></nav>
+<button type="button" class="to-top" aria-label="맨 위로" onclick="window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script>(function(){var b=document.querySelector('.to-top');function f(){b.classList.toggle('show',window.scrollY>400)}addEventListener('scroll',f,{passive:true});f();})();</script>
+<script src="cursor.js"></script>
+</body>
+</html>
