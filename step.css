@@ -22,8 +22,9 @@ a { color: inherit; }
 /* hero: number + title on the left, the stop's puzzle photo on the right */
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(24px, 5vw, 64px); align-items: center; padding: clamp(28px, 5vw, 56px) 0 clamp(16px, 3vw, 32px); }
 .hero.solo { grid-template-columns: 1fr; text-align: center; max-width: 720px; margin: 0 auto; }
-.hero .num { margin: 0; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-size: clamp(72px, 11vw, 128px); line-height: .9; color: var(--light); }
-.hero .eyebrow { margin: 10px 0 0; font-size: 14px; letter-spacing: .08em; color: var(--sky); }
+.hero .num { margin: 0; font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-variant-numeric: lining-nums; font-size: clamp(72px, 11vw, 128px); line-height: 1; color: var(--light); }
+.hero .eyebrow { position: relative; }
+.hero .eyebrow { margin: 14px 0 0; font-size: 14px; letter-spacing: .08em; color: var(--sky); }
 .hero .eyebrow span { color: var(--muted); }
 .hero h1 { margin: 8px 0 4px; font-family: "Gamja Flower", cursive; font-weight: 400; font-size: clamp(38px, 5.4vw, 58px); line-height: 1.15; color: var(--ink); text-wrap: balance; }
 .hero .sub { margin: 0; font-family: "Gowun Batang", serif; font-weight: 700; font-size: clamp(18px, 2vw, 21px); color: var(--deep); }
