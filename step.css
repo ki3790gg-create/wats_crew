@@ -54,7 +54,8 @@ a { color: inherit; }
 .shots img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; background: #e6ebcf; }
 .shots.tall img { aspect-ratio: 3 / 4; }
 .card.wide { grid-column: 1 / -1; }
-.clip video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #e6ebcf; }
+.clips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.clips video, .clip video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: #e6ebcf; }
 .card.wide .shots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .video-note { color: var(--muted); font-size: 14px; display: flex; align-items: center; gap: 8px; }
 .video-note svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; flex: none; }
@@ -135,6 +136,7 @@ a { color: inherit; }
   .hero-photo { order: -1; max-width: 300px; margin: 0 auto; }
   .crew, .acts, .pics, .quotes { grid-template-columns: 1fr; }
   .card.wide .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .clips { grid-template-columns: 1fr; }
   .roles thead { display: none; }
   .roles, .roles tbody, .roles tr, .roles td { display: block; }
   .roles tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
